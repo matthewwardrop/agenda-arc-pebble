@@ -1,0 +1,8 @@
+build/
+.lock-waf*
+.wafpickle*
+*.pbw
+node_modules/
+.vscode/
+.pebble-logs*
+.DS_Store

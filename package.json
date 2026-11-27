@@ -1,0 +1,61 @@
+{
+  "name": "agenda-arc",
+  "author": "Matthew Wardrop",
+  "version": "0.0.1",
+  "keywords": ["calendar", "agenda", "events", "arc"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Agenda Arc",
+    "uuid": "6f0a882b-82bf-4b5a-80fd-34c667ddaf44",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "capabilities": [
+      "health",
+      "configurable"
+    ],
+    "usesPermissions": [
+      "Calendar",
+      "Health"
+    ],
+    "targetPlatforms": [
+      "emery",
+      "flint",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": [
+      "N_HOURS",
+      "SHOW_ALL_DAY",
+      "SHOW_HR",
+      "ACCEL_TAP",
+      "HOURLY_BEEP",
+      "QUIET_START_HOUR",
+      "QUIET_END_HOUR",
+      "BEEP_VOLUME",
+      "BEEP_PITCH_HZ",
+      "BEEP_COUNT",
+      "BEEP_DURATION_MS",
+      "SUB_BEEP_INTERVAL",
+      "SUB_BEEP_VOLUME",
+      "SUB_BEEP_PITCH_HZ",
+      "SUB_BEEP_COUNT",
+      "SUB_BEEP_DURATION_MS",
+      "PREVIEW_BEEP",
+      "REQUEST_SYNC",
+      "EVENT_COUNT",
+      "EVENT_INDEX",
+      "EVENT_START",
+      "EVENT_END",
+      "EVENT_COLOR",
+      "EVENT_ALL_DAY",
+      "EVENT_TITLE",
+      "EVENT_LOCATION"
+    ],
+    "resources": {
+      "media": []
+    }
+  }
+}
